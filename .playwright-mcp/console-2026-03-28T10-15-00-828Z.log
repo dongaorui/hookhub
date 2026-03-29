@@ -1,0 +1,656 @@
+[      22ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[      81ms] Error: ./app/components/Header.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export function Header() {
+  4 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/page.tsx
+
+
+    at <unknown> (Error: ./app/components/Header.tsx:1:1)
+    at Object.getCompilationErrors (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1189:59)
+    at DevBundlerService.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:719:42)
+    at DevServer.findPageComponents (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:689:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/base-server.js:1745:26)
+[      70ms] [ERROR] ./app/components/Header.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export function Header() {
+  4 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[      71ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[      71ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[     127ms] [ERROR] ./app/components/Header.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export function Header() {
+  4 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[     127ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[     127ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36805ms] [ERROR] ./app/components/Header.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export function Header() {
+  4 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36805ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36805ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36923ms] [ERROR] ./app/components/Header.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export function Header() {
+  4 |   return (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/page.tsx @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36923ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   36924ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43007ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[   43076ms] Error: ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./app/components/HookCard.tsx:1:1)
+    at Object.getCompilationErrors (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1189:59)
+    at DevBundlerService.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:719:42)
+    at DevServer.findPageComponents (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:689:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/base-server.js:1745:26)
+[   43076ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43076ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43138ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43138ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43214ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   43214ms] [ERROR] ./app/components/HookCard.tsx:1:1
+Export Github doesn't exist in target module
+> 1 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Hook, Category } from "@/lib/types/hook";
+  3 |
+  4 | interface HookCardProps {
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   49819ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[   50170ms] ReferenceError: Github is not defined
+    at HookCard (http://localhost:3000/_next/static/chunks/_0oeb9-~._.js:227:224)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:2647:64)
+[ 2345914ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2346001ms] Error: ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./app/components/HookCard.tsx:2:1)
+    at Object.getCompilationErrors (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1189:59)
+    at DevBundlerService.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:719:42)
+    at DevServer.findPageComponents (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/dev/next-dev-server.js:689:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/dongaorui/projects/hookhub/node_modules/next/dist/server/base-server.js:1745:26)
+[ 2346002ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[ 2346003ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[ 2346144ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[ 2346144ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[ 2346241ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[ 2346242ms] [ERROR] ./app/components/HookCard.tsx:2:1
+Export Github doesn't exist in target module
+  1 | import { Hook, Category } from "@/lib/types/hook";
+> 2 | import { Github } from "lucide-react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | interface HookCardProps {
+  5 |   hook: Hook;
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./app/components/HookCard.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Client Component Browser]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/HookCard.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Client Component SSR]
+    ./app/components/HookGrid.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945

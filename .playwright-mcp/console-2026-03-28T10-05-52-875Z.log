@@ -1,0 +1,45 @@
+[    3686ms] [WARNING] Specifying 'overflow: visible' on img, video and canvas tags may cause them to produce visual content outside of the element bounds. See https://github.com/WICG/view-transitions/blob/main/debugging_overflow_on_images.md for details. @ https://edition.cnn.com/:9320
+[    4647ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://api.rlcdn.com/api/identity/envelope?pid=13452:0
+[    4794ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://securepubads.g.doubleclick.net/tag/js/gpt.js:0
+[    6263ms] [ERROR] Failed to load resource: the server responded with a status of 410 (Gone) @ https://ads.stickyadstv.com/user-matching?id=185&_fw_gdpr=0&_fw_gdpr_consent=:0
+[    6360ms] [ERROR] Failed to load resource: the server responded with a status of 410 (Gone) @ https://ads.stickyadstv.com/auto-user-sync:0
+[    7179ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.11840995645108943:0
+[    8115ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?us_privacy=1---&gdpr=0&google_nid=B765081F39B1F7&google_push=&google_hm=KNmE5BAnUsMowevD0z6_OQ:0
+[    9295ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[    9301ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[    9324ms] [ERROR] Error in loadScript. The promise timed out. @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-body-1fce5e168fb1eed920bbf774431d749437de654c05f8f151917b9d00d0a7a702.min.js:0
+[    9498ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.7390713800815473:0
+[   10326ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://tpc.googlesyndication.com') does not match the recipient window's origin ('https://edition.cnn.com'). @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   10338ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[   10345ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[   10345ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://tpc.googlesyndication.com') does not match the recipient window's origin ('https://edition.cnn.com'). @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   11011ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   12398ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   21689ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://p1cluster.cxense.com/p1.js:0
+[   21831ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://events.brightline.tv/track:0
+[   21832ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://events.brightline.tv/track:0
+[   23058ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=pubmatic&google_cm&google_sc&gdpr=0&gdpr_consent=:0
+[   23058ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=pubmatic&google_hm=RUM1OUIzOTYtMjM2OC00NTZELThEN0ItNDE5ODk3OEJEOTIy&gdpr=0&gdpr_consent=&google_cm:0
+[   23058ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=pmeb&google_sc=1&google_hm=7FmzliNoRW2Ne0GYl4vZIg%3D%3D&gdpr=0&gdpr_consent=&google_cm:0
+[   23924ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://us-u.openx.net/w/1.0/cm?id=e508c905-ddce-4732-92a4-0b0f5b72a28f&r=https%3A%2F%2Fidsync.rlcdn.com%2F396846.gif%3Fserved_by%3Devergreen%26partner_uid%3D:0
+[   24597ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=index&google_cm&google_hm=aceoCYsFVbcAIuDwAI6udwAAEv8AAAIB&gdpr_consent=&us_privacy=&gdpr=&gpp=&gpp_sid=:0
+[   25028ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=casale_media2_dbm&google_cm&google_sc&google_hm=aceoCYsFVbcAIuDwAI6udwAA:0
+[   25247ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rubicon&google_cm&google_sc&process_consent=T&us_privacy=1---:0
+[   25691ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rp&google_cm&google_hm=TU5BNjBFRjMtMVgtOFlVVw==&us_privacy=1---:0
+[   26118ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rubicon&google_hm=MjU3NDllYTRlMGYwNGRlYTYwNzhkMTBiZTU3Mjg2MGMzOGZlOTEwNQ&us_privacy=1---:0
+[   35127ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cdn.indexww.com/ht/htw-pixel.gif?aceoCYsFVbcAIuDwAI6udwAA%264863:0
+[   35175ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sg.semasio.net/sync/1/15927723?&gdpr=0&gdpr_consent=&sInitiator=external&sExtCookieId=EC59B396-2368-456D-8D7B-4198978BD922:0
+[   36199ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://match.prod.bidr.io/cookie-sync/rp?bee_sync_partners=rp&us_privacy=1---:0
+[   36201ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.springserve.com/usersync?aid=1000025&uuid=MNA60EF3-1X-8YUW&us_privacy=1---:0
+[   37605ms] [ERROR] Failed to load resource: net::ERR_TOO_MANY_REDIRECTS @ https://sync.crwdcntrl.net/qmap?c=1389&tp=STSC&tpid=4d4164b5-0bf9-4adc-b85e-8b09e4112d3f-69c7a824-5347&gdpr=0&gdpr_consent=&d=https%3A%2F%2Fid5-sync.com%2Fc%2F963%2F826%2F1%2F8.gif%3Fpuid%3D4d4164b5-0bf9-4adc-b85e-8b09e4112d3f-69c7a824-5347%26gdpr%3D0%26gdpr_consent%3D:0
+[  104027ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:80
+[  104038ms] [ERROR] Not signed in with the identity provider. @ https://edition.cnn.com/:0
+[  107075ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:81
+[  161821ms] [ERROR] Failed to load resource: net::ERR_EMPTY_RESPONSE @ https://cf.live.cnn.asia.prd.media.max.com/live/use1/d17_CixjNDllYjI0My1lM2I2LTU3ODUtOGI0Yi0xNGQwNDE2YzgzNGEtdXMtZWFzdBINYm9sdC1nbG8tcHJvZBoTEhFwYWNrYWdlci1tcDQtY2VuYw/token=Expires=1774778763&KeyName=d88baa9e-ef53-40c9-ad99-b1101be9a177&Info=eyJ1c2VySWQiOiJlZWRmZDZjOS1iYjA3LTQzYzYtOWY0NC1jNjYzODAxZDIyNDgiLCAiZGV2aWNlIjoiZWVkZmQ2YzktYmIwNy00M2M2LTlmNDQtYzY2MzgwMWQyMjQ4IiwgInNlc3Npb25JZCI6IjE1M2E1YmUyLTNjZTQtNGJhOS05ODIzLWIxMDIwNmM1MzAyZiIsICJlZGl0SWQiOiJjNDllYjI0My1lM2I2LTU3ODUtOGI0Yi0xNGQwNDE2YzgzNGEiLCAiZ2VvIjoiU0ciLCAidGltZXN0YW1wIjoiMjAyNi0wMy0yOFQxMDowNjowM1oiLCAidGVuYW50IjoiY25uIn0=&Signature=17d70ac9e6343f06adaae37352ec00b2b29740544bc3be504e150d4b608ad2e3/main.mpd?rtype=s&reg=ap-southeast-1&pid=153a5be2-3ce4-4ba9-9823-b10206c5302f&ctx=KLUv_WMa3e0KcACFBgCTzSg5JCIfcKwI7ANE6OEqbLDhKkyNB4lQeW0UoQJhGzEdKwKrRPeBDzxuFOGNN4LgAQkbHCsCE4CECyaQgSQWX7DFFUI-PAEHUHRB9cK0lU6DWSN3altfb7ZunslXStUQTNTc4LdzONAfEWr0bFez424-Z5zPLLlnzaE0c7Ep9_KlEvLzfG8tpO-ciTfzW3WklMvu-KkcavlOvfggdBDABhsuAAUIDPwM_ody8IwAxO3SuhOdzLXryYetfYs8SkitJ__Jmry1auP2n3OQOEUB&ps=&ismaster=:0
+[  514079ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://edition.cnn.com/public/api/alerts:0
+[  514081ms] Uncaught (in promise) TypeError: Failed to fetch
+    at <anonymous> (https://cadmus.script.ac/d2uap9jskdzp2/script.js:0:104771)
+    at r (https://edition.cnn.com/:16914:417)
+    at t.exports.get (https://edition.cnn.com/:16914:566)
+    at check (https://edition.cnn.com/:17598:1050)
+    at <anonymous> (https://edition.cnn.com/:17598:571)

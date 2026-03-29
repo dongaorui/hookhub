@@ -1,0 +1,124 @@
+[    7722ms] [WARNING] Specifying 'overflow: visible' on img, video and canvas tags may cause them to produce visual content outside of the element bounds. See https://github.com/WICG/view-transitions/blob/main/debugging_overflow_on_images.md for details. @ https://www.cnn.com/:5239
+[    9912ms] [ERROR] %c TOS was NOT accepted, AdFuel will not load. background: red;color:white; @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-7074d32a40e2df03df1edf43d5688376effcd2f78e774d3b81885a3798eabf0c.min.js:0
+[   18077ms] [WARNING] [iFrameSizer][Host page: iFrameResizer0] IFrame has not responded within 5 seconds. Check iFrameResizer.contentWindow.js has been loaded in iFrame. This message can be ingored if everything is working, or you can set the warningTimeout option to a higher value or zero to suppress this warning. @ https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.6.1/iframeResizer.min.js:7
+[   21046ms] [WARNING] [iFrameSizer][Host page: iFrameResizer0] IFrame has not responded within 5 seconds. Check iFrameResizer.contentWindow.js has been loaded in iFrame. This message can be ingored if everything is working, or you can set the warningTimeout option to a higher value or zero to suppress this warning. @ https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.6.1/iframeResizer.min.js:7
+[   24921ms] [ERROR] [WMUC]: OneTrust Error ( 3 ):  SDK load timeout @ https://www.cnn.com/:402
+[   34195ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:80
+[   34203ms] [ERROR] Not signed in with the identity provider. @ https://www.cnn.com/:0
+[   34409ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:345231)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:338565)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:311229 @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[   34437ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:327406
+    at a.execute (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025302)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1027406)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025127) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[   34438ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:327574
+    at a.execute (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025302)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1027406)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025127) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[   34464ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[   34470ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[   35764ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   38017ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[   44541ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:81
+[   65990ms] TypeError: Cannot read properties of undefined (reading 'track')
+    at c (https://www.cnn.com/:24576:1241)
+    at T (https://www.cnn.com/:24576:1442)
+[   67014ms] [WARNING] Specifying 'overflow: visible' on img, video and canvas tags may cause them to produce visual content outside of the element bounds. See https://github.com/WICG/view-transitions/blob/main/debugging_overflow_on_images.md for details. @ https://www.cnn.com/:5624
+[   68774ms] [ERROR] Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID @ https://api.rlcdn.com/api/identity/envelope?pid=13452:0
+[   73255ms] [ERROR] The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-1abe9f8e49ac81ab68a441747f9f12e27db7bf09b4ec0672568b0a2a9330eab7.min.js:0
+[   73257ms] [ERROR] There was an error loading the Integral Ad Science script. The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-1abe9f8e49ac81ab68a441747f9f12e27db7bf09b4ec0672568b0a2a9330eab7.min.js:0
+[   73259ms] The promise timed out.
+[   73295ms] [ERROR] Error in loadScript. The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-7074d32a40e2df03df1edf43d5688376effcd2f78e774d3b81885a3798eabf0c.min.js:0
+[   80415ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://securepubads.g.doubleclick.net/tag/js/gpt.js:0
+[   80798ms] [ERROR] Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID @ https://api.rlcdn.com/api/identity?pid=2&rt=envelope:0
+[   82085ms] [WARNING] [iFrameSizer][Host page: iFrameResizer0] IFrame has not responded within 5 seconds. Check iFrameResizer.contentWindow.js has been loaded in iFrame. This message can be ingored if everything is working, or you can set the warningTimeout option to a higher value or zero to suppress this warning. @ https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.6.1/iframeResizer.min.js:7
+[   84200ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.10741122899659594:0
+[   87759ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.7268089196737648:0
+[  103752ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=epsilon&google_cm:0
+[  103754ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=bidswitch_dbm&google_cm&google_sc&google_dbm:0
+[  105509ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:345231)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:338565)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:311229
+    at ft (https://cadmus.script.ac/d2uap9jskdzp2/script.js:1:107976) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[  105519ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at t.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:317741)
+    at d (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:290106)
+    at Generator.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:291430)
+    at Generator.next (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:290516) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[  105533ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[  105539ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:317982)
+    at d (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:290106)
+    at Generator.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:291430)
+    at Generator.next (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:290516)
+    at qe (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:296008)
+    at o (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:296212) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[  105566ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:327406
+    at a.execute (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025302)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1027406)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025127) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[  105575ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24267:1086
+    at n (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:266761)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:267299)
+    at e.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:268206)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:227494)
+    at t.value (https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:355213)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-476be30d/boltInstance:1:327574
+    at a.execute (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025302)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1027406)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-f9ea2c98/vendor:1:1025127) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:0
+[  105585ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[  105593ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[  105602ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:0
+[  106428ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[  106457ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://id.geistm.com/m/OB/CaQ9pE47JA046XR2keXpPP6bS21DKWJzs2GVf8_I2UE0cjK-RqEaA5FAqTnj56nY:0
+[  106556ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://u.openx.net/w/1.0/cm?id=00df9f64-6f67-4cae-aeb2-d951da52047c&r=https%3A%2F%2Fsync.outbrain.com%2Fcookie-sync%3Fp%3Dopenx%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1YNN%26initiator%3Dob%26obUid%3DCaQ9pE47JA046XR2keXpPP6bS21DKWJzs2GVf8_I2UE0cjK-RqEaA5FAqTnj56nY%26uid%3D:0
+[  108510ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-b296f72a/boltPlayer:0
+[  119139ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://csync.loopme.me/?pubid=11552&gdpr=0&gdpr_consent=&redirect=https%3A%2F%2Fsync.outbrain.com%2Fcookie-sync%3Fp%3Dloopme%26initiator%3Dob%26obUid%3DCaQ9pE47JA046XR2keXpPP6bS21DKWJzs2GVf8_I2UE0cjK-RqEaA5FAqTnj56nY%26us_privacy%3D1YNN%26uid%3D%7Bviewer_token%7D:0
